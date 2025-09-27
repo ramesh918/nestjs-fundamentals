@@ -1,0 +1,50 @@
+### singup
+POST http://localhost:4400/auth/signup
+Content-Type: application/json
+
+{
+    "email":"ramesh91282naidu@gamil.com",
+    "password":"Helen@282"
+}
+
+### signin
+POST http://localhost:4400/auth/signin
+Content-Type: application/json
+
+{
+    "email":"ramesh9182naidu@gamil.com",
+    "password":"Helen@282"
+}
+
+### signout
+POST http://localhost:4400/auth/signout
+
+### Get whoamai
+GET http://localhost:4400/auth/whoami
+
+### Get particualr user by id
+GET http://localhost:4400/auth/4
+
+
+### Get userd by email
+GET http://localhost:4400/auth?email=india6@gamil.com
+
+
+### Delete particualr user by id
+DELETE  http://localhost:4400/auth/5
+
+### Update particualr user by id
+PATCH   http://localhost:4400/auth/3
+Content-Type: application/json
+
+{
+    "email":"rameh@gamil.com"
+}
+
+
+### setcolor
+GET http://localhost:4400/auth/color/red
+
+
+### getcolor
+GET http://localhost:4400/auth/color
