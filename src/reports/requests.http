@@ -1,0 +1,13 @@
+POST http://localhost:4400/reports/
+Content-Type: application/json
+
+{
+    "price": "10000",
+    "make": "india",
+    "model": "oiqu332",
+    "year": 2035,
+    "mileage":1000,
+    "lng": 23,
+    "lat": 34
+
+}

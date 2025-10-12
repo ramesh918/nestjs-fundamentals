@@ -104,3 +104,5 @@ Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
 2. `@nestjs/typeorm` : package used to do proper integration b/w nestjs and typeorm
 3. `typeorm` is for typeorm
 4. `sqlite3` is for database
+5. For making configuraiton use `npm i @nestjs/config`
+6. For setting the enviroment varaibles for all kind of operating system : `npm i cross-env`

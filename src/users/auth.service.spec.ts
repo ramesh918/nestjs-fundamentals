@@ -49,8 +49,7 @@ describe('Auth Services', () => {
 
     it('check already existed email', async () => {
 
-        fakeUserService.find = () => Promise.resolve([{ id: 1, email: "ra@gami.com", password: "asdd" } as User])
-
+       await service.signup('asdflkj@asdlfkj.com', 'passdflkj')
         await expect(
             service.signup('asdflkj@asdlfkj.com', 'passdflkj'),
         ).rejects.toThrow(BadRequestException);
@@ -66,17 +65,17 @@ describe('Auth Services', () => {
 
     it('siging: password is not correct', async()=>{
 
-         fakeUserService.find = () => Promise.resolve([{ id: 1, email: "ra2@gami.com", password: "asdd" } as User])
+        await service.signup('2asdflkj@asdlfkj.com', '2passdflkj')
 
      await expect(
-            service.signin('asdflkj@asdlfkj.com', 'passdflkj'),
+            service.signin('2asdflkj@asdlfkj.com', 'passdflkj'),
         ).rejects.toThrow(BadRequestException);
     })
 
     it('siging: password is  correct', async()=>{
 
-           await service.signup('asdflkj@asdlfkj.com', 'passdflkj')
-           const user = await service.signin('asdflkj@asdlfkj.com', 'passdflkj')
+           await service.signup('7asdflkj@asdlfkj.com', 'passdflkj')
+           const user = await service.signin('7asdflkj@asdlfkj.com', 'passdflkj')
            expect(user).toBeDefined()
        
     })

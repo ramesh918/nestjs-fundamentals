@@ -12,7 +12,7 @@ POST http://localhost:4400/auth/signin
 Content-Type: application/json
 
 {
-    "email":"ramesh9182naidu@gamil.com",
+    "email":"ramesh91282naidu@gamil.com",
     "password":"Helen@282"
 }
 

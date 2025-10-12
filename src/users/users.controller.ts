@@ -9,13 +9,13 @@ import {
 import { CreatUserDTO } from './dtos/create-user.dto';
 import { UpdateUserDTO } from './dtos/update-user.dto';
 import { UsersService } from './users.service';
-import { serialize } from 'src/interceptors/serialize.interceptor';
+import { serialize } from '../interceptors/serialize.interceptor';
 import { UserDTO } from './dtos/user.dto';
 import { AuthService } from './auth.service';
 import { CurrentUser } from './decorators/current-users.decorator';
 // import { CurrentUserIntercepter } from './interceptors/current-user.interceptor';
 import { User } from './user.entity';
-import { AuthGuard } from 'src/guards/AuthGuard';
+import { AuthGuard } from '../guards/AuthGuard';
 
 @Controller('auth')
 @serialize(UserDTO)
