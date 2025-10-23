@@ -1,13 +1,26 @@
+### Create report
 POST http://localhost:4400/reports/
 Content-Type: application/json
 
 {
-    "price": "10000",
+    "price": "10089",
     "make": "india",
-    "model": "oiqu332",
-    "year": 2035,
+    "model": "ramef234",
+    "year": 2027,
     "mileage":1000,
     "lng": 23,
     "lat": 34
 
 }
+
+### change approval
+PATCH http://localhost:4400/reports/8
+Content-Type: application/json
+
+{
+    "approved": false
+}
+
+
+### Get estimate
+GET http://localhost:4400/reports?make=india&model=ramef234&year=2025&lng=23&lat=34&mileage=1000

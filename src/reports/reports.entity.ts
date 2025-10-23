@@ -1,14 +1,16 @@
-import { User } from "src/users/user.entity";
-import { Column, Entity, PrimaryGeneratedColumn, ManyToOne} from "typeorm";
-
+import { User } from "../users/user.entity";
+import { Column, Entity, PrimaryGeneratedColumn, ManyToOne } from "typeorm";
 
 @Entity()
 export class Report {
     @PrimaryGeneratedColumn()
-    id : number;
+    id: number;
 
     @Column()
-    price : number;
+    price: number;
+
+    @Column({ default: false })
+    approved: boolean
 
     @Column()
     make: string;
@@ -22,14 +24,12 @@ export class Report {
     @Column()
     mileage: number
 
+    @Column()
+    lng: number
 
     @Column()
-    lng:number
+    lat: number
 
-    @Column()
-    lat:number
-
-    @ManyToOne(()=>User, (user)=>user.reports)
+    @ManyToOne(() => User, (user) => user.reports)
     user: User
-
 }

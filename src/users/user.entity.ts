@@ -1,9 +1,10 @@
-import { Report } from "src/reports/reports.entity";
-import { Entity, Column, PrimaryGeneratedColumn, AfterInsert, AfterUpdate, AfterRemove,OneToMany } from "typeorm";
+import { Report } from "../reports/reports.entity";
+import { Entity, PrimaryGeneratedColumn, Column, OneToMany } from "typeorm";
+
 @Entity()
-export class User{
+export class User {
     @PrimaryGeneratedColumn()
-    id: number ;
+    id: number;
 
     @Column()
     email: string;
@@ -11,24 +12,6 @@ export class User{
     @Column()
     password: string;
 
-    @OneToMany(()=>Report,(report)=>report.user)
-    reports: Report[]
-
-    @AfterInsert()
-    logAfterInsert()
-    {
-        console.log("A record is inserted with id "+this.id)
-    }
-
-    @AfterUpdate()
-    logAfterUpdate()
-    {
-        console.log("A record is updateded with id "+this.id)
-    }
-
-    @AfterRemove()
-    logAfterRemove()
-    {
-        console.log("A record is removed with id "+this.id)
-    }
+    @OneToMany(() => Report, (report) => report.user)
+    reports: Report[];
 }
