@@ -27,7 +27,7 @@ const AppDataSource = new DataSource({
   synchronize: false,     // migrations are used instead
   logging: true,
   entities: [User, Report, 'src/**/*.entity.{ts,js}', 'dist/**/*.entity.{ts,js}'],
-  migrations: ['src/migration/**/*.{ts,js}', 'dist/migration/**/*.{ts,js}'],
+  migrations: [ 'dist/migrations/**/*.{ts,js}'],
 });
 
 export default AppDataSource;
